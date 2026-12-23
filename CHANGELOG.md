@@ -1,6 +1,8 @@
 <a name="unreleased"></a>
 ## [Unreleased]
 
+- Upgraded chart version from 1.1.1 to 1.1.3.
+
 
 <a name="v0.5.0"></a>
 ## [v0.5.0] (August 25, 2025)
